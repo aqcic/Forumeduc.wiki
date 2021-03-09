@@ -3,8 +3,8 @@ Welcome to the Forumeduc wiki!
 # Summary
 
 ### Getting Started
-* [Greeting](../Greeting)
+* [Greeting](./Greeting)
 
 
 ## Rules
-* [Code of Conduct](../Code-of-conduct-v2)
+* [Code of Conduct](./Code-of-conduct-v2)
